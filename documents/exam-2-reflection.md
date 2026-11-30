@@ -19,8 +19,9 @@ best ways to figure out what each part of a web app is actually responsible for.
 - **Your name** on the paper.
 - **Due in person at the start of class on Monday, December 7.** No email or myCourses submissions
   unless you've made arrangements with me ahead of time.
-- **Credit:** up to 2 points back on Exam 2. How much is at my discretion and depends on how
-  specific and thoughtful your reflection is.
+- **Credit:** up to 2 points back on Exam 2, which is out of 35. That's almost 6% of the exam,
+  enough to move your exam grade by more than half a letter. How much you get is at my discretion
+  and depends on how specific and thoughtful your reflection is.
 
 You don't need to install or build anything. Reading the official documentation or the
 getting-started tutorial for your pick is enough. Spend enough time with it that you could explain
