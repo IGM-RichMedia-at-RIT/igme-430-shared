@@ -163,7 +163,9 @@ RIT Academic Honesty Policy: https://www.rit.edu/academicaffairs/policiesmanual/
 - The last day to withdraw with a grade of W is TBD.
 - You have one semester to challenge your grade. After that, grades cannot be challenged (IGM department policy).
 
-**Days we do not meet.** This section meets Mon/Wed/Fri, so we lose four class days to breaks: Monday September 7 (Labor Day), Monday October 12 (October Break), and Wednesday November 25 and Friday November 27 (Thanksgiving). Our last class is Monday December 7. We do not meet during the final exam period.
+**Days we do not meet.** This section meets Mon/Wed/Fri, so we lose four class days to breaks: Monday September 7 (Labor Day), Monday October 12 (October Break), and Wednesday November 25 and Friday November 27 (Thanksgiving). Our last class is Monday December 7.
+
+**Final exam period.** There is no final exam in this course. We use our final exam slot, Monday December 14 from 1:30 to 2:30 PM, for an optional Project 2 showcase on Zoom. Present your project and you earn 3 bonus points on Project 2. If you skip it, you lose nothing.
 
 ---
 

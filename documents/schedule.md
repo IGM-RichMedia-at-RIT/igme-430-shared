@@ -27,8 +27,8 @@ date, myCourses wins.
 | 13       | 11/16 – 11/20 | 3        | Light Exam Review + Project 2 Work Time (M)\* · **Exam 2 (W)** · Project 2 Work Time (F)\* | **Project 2: Milestone**                            |
 | 14       | 11/23 – 11/27 | **1**    | **No Wednesday or Friday (Thanksgiving)** · Project 2 Work Time (M)\*                   | nothing due                                         |
 | 15       | 11/30 – 12/4  | 3        | Sass and Gulp (M) · Project 2 Work Time / Flex Topics (W/F)\*                           | nothing due                                         |
-| Last day | 12/7          | 1        | Project 2 Work Time / Flex Topics\*                                                     | **Project 2: Final** (due Reading Day, Tue 12/8)    |
-| Finals   | 12/9 – 12/16  | 0        | We do not meet during the final exam period                                             | nothing due                                         |
+| Last day | 12/7          | 1        | Project 2 Work Time / Flex Topics\*                                                     | nothing due                                         |
+| Finals   | 12/9 – 12/16  | 0        | No final exam · Optional Project 2 showcase on Zoom, **Mon 12/14, 1:30–2:30 PM** (3 bonus points on P2) | **Project 2: Final** (due **Sun 12/13**, 11:59 PM) |
 
 \* Project work days are required class days and attendance is taken.
 
@@ -40,4 +40,4 @@ This section meets Mon/Wed/Fri, so we lose four class days to breaks:
 - Monday October 12, October Break
 - Wednesday November 25 and Friday November 27, Thanksgiving
 
-Our last class is Monday December 7. We do not meet during the final exam period.
+Our last class is Monday December 7. There is no final exam. Our final exam slot, Monday December 14 from 1:30 to 2:30 PM, is an optional Project 2 showcase on Zoom: present your project and earn 3 bonus points on Project 2.
