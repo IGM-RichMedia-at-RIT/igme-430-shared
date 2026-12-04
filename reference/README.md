@@ -80,6 +80,10 @@ Express replaces the hand-written server from Weeks 2 to 4. The same jobs (serve
 
 - [Socket.IO: the 11C class walkthrough](realtime/socket-io-11c-walkthrough.md): the server talking first, two windows chatting with no refresh, and rooms. Socket.IO isn't required for any assignment. This is my teaching guide, shared for anyone who wants to run the demo start to finish, so it's a step-by-step walkthrough instead of the usual format. The note at the top of the page says how it was made.
 
+## AI APIs (Week 15)
+
+- [An AI harness: the 15C class walkthrough](ai/ai-harness-15c-walkthrough.md): getting a key for RIT's GenAI server, your first request with `fetch`, giving a chat a memory, and (optional) letting the AI call your own functions with tools. Not required for any assignment, so it's a step-by-step walkthrough instead of the usual format.
+
 ## DomoMaker and Project 2: where each piece is
 
 DomoMaker A through D is the Week 8 to 10 material assembled into one app, with login added. Project 2 is the same stack again, on your own idea. Where each piece lives:
